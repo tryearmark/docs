@@ -1,0 +1,89 @@
+---
+title: "Snippets"
+sidebarTitle: "Snippets"
+description: "Map short spoken phrases to links, email sign-offs, or multi-line AI prompts that expand automatically when you dictate."
+keywords:
+  [
+    "dictation",
+    "snippets",
+    "text expansion",
+    "voice shortcuts",
+    "prompts",
+    "templates",
+  ]
+---
+
+Snippets let you say a short trigger phrase and have Earmark insert saved text, links, or multi-line AI prompts. You can save up to **300 snippets** (up to **2,000 characters** each), and your snippets sync with your account across Macs.
+
+## Create a snippet
+
+<Steps>
+  <Step title="Open Snippets">
+    Go to **Settings > Dictation > Personalization > Snippets** and click **Add**.
+  </Step>
+  <Step title="Enter your spoken trigger">
+    Under **When you say**, enter the short phrase you want to speak—for example, `my booking link`.
+  </Step>
+  <Step title="Enter the replacement text">
+    Under **Earmark types**, enter the exact text, URL, or multi-line template Earmark should insert.
+  </Step>
+  <Step title="Save">
+    Click **Add snippet** or press `⌘Enter`.
+  </Step>
+</Steps>
+
+## Example snippets
+
+<Tabs>
+  <Tab title="Scheduling link">
+    **When you say:** `my booking link`
+
+    **Earmark types:**
+
+    ```text
+    https://cal.com/your-name/30min
+    ```
+  </Tab>
+  <Tab title="Email sign-off">
+    **When you say:** `my intro sign off`
+
+    **Earmark types:**
+
+    ```text
+    Best,
+    Alex Rivera
+    Product Lead at Acme
+    ```
+  </Tab>
+  <Tab title="Reusable AI prompt">
+    **When you say:** `code review prompt`
+
+    **Earmark types:**
+
+    ```text
+    Review this diff for:
+    - Edge cases and error handling
+    - Regressions in existing behavior
+    - Missing tests
+    ```
+  </Tab>
+</Tabs>
+
+## Single-line vs. multi-line snippets
+
+<Columns cols={2}>
+  <Card title="Single-line snippets" icon="minus">
+    <Badge color="green">Standard text fields</Badge>
+
+    Expand inline inside sentences and standard text fields—including chat boxes, email subjects, and search bars.
+  </Card>
+  <Card title="Multi-line snippets" icon="align-left">
+    <Badge color="blue">Multi-line fields only</Badge>
+
+    Insert cleanly into emails, notes, documents, and AI chat composers. Automatically skipped in single-line inputs like browser address bars or search fields.
+  </Card>
+</Columns>
+
+<Note>
+**Skipped in code editors and terminals.** Snippets and exact dictionary replacements are automatically skipped in code editors and terminals so spoken identifiers, flags, and commands stay literal.
+</Note>

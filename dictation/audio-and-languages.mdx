@@ -1,0 +1,57 @@
+---
+title: "Audio, languages, and context"
+sidebarTitle: "Audio and languages"
+description: "Configure your dictation microphone, Bluetooth auto-routing, 32 supported languages, and optional on-screen context."
+keywords:
+  [
+    "dictation",
+    "microphone",
+    "Bluetooth",
+    "languages",
+    "auto-detect",
+    "multilingual",
+    "screen context",
+  ]
+---
+
+Fine-tune which microphone Earmark listens to, which languages it transcribes, and whether it uses nearby on-screen text to improve spelling accuracy.
+
+## Microphone
+
+Configure your input device under **Settings > Dictation > General > Microphone**.
+
+- **Auto (default):** Picks the best available microphone automatically.
+- **Specific input:** Select a wired, USB, or external microphone directly. If that device is later disconnected, Earmark falls back to **Auto** automatically.
+
+<Tip icon="headphones">
+**Using Bluetooth headphones?** Leave **Microphone** set to **Auto**. When your Mac's default input is a Bluetooth headset, **Auto** prefers a non-Bluetooth microphone (such as your Mac's built-in mic) so your headphones keep crisp stereo playback instead of dropping into lower-quality headset call mode while you dictate.
+</Tip>
+
+## Languages
+
+Configure dictation languages under **Settings > Dictation > General > Languages**. Your language selection syncs with your account across Macs.
+
+<Columns cols={2}>
+  <Card title="Specific languages" icon="language">
+    <Badge color="green">Default: English</Badge>
+
+    Pick one or more of the 32 supported languages for the highest recognition accuracy when you dictate in known languages.
+  </Card>
+  <Card title="Auto-detect" icon="globe">
+    <Badge color="blue">Multilingual</Badge>
+
+    Dictate across supported languages without manually switching settings between messages.
+  </Card>
+</Columns>
+
+<Accordion title="View all 32 supported languages">
+Afrikaans, Arabic, Cantonese, Catalan, Danish, Dutch, English, Estonian, Finnish, French, Galician, German, Hebrew, Hindi, Italian, Japanese, Korean, Mandarin, Marathi, Norwegian, Norwegian Nynorsk, Persian, Portuguese, Romanian, Russian, Spanish, Swedish, Turkish, Urdu, Vietnamese, Xhosa, and Zulu.
+</Accordion>
+
+## Use what's on screen
+
+Enabled by default under **Settings > Dictation > Context**, **Use what's on screen** reads nearby text in your active app so Earmark accurately spells people's names, `@handles`, ticket IDs, and technical terms already visible in front of you.
+
+<Note icon="lock">
+**Password fields are never read.** Earmark skips secure text inputs, and macOS Secure Keyboard Entry prevents reading or capturing inside password fields. Turning off **Use what's on screen** also disables [automatic spelling learning](/dictation/dictionary#automatic-spelling-learning).
+</Note>

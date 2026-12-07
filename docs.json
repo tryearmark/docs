@@ -59,6 +59,18 @@
             ]
           },
           {
+            "group": "Dictation",
+            "icon": "microphone",
+            "pages": [
+              "dictation/overview",
+              "dictation/writing-styles",
+              "dictation/dictionary",
+              "dictation/snippets",
+              "dictation/audio-and-languages",
+              "dictation/history-and-privacy"
+            ]
+          },
+          {
             "group": "Using Earmark",
             "icon": "map",
             "pages": [
@@ -201,6 +213,10 @@
     ]
   },
   "redirects": [
+    {
+      "source": "/earmark-basics/dictation",
+      "destination": "/dictation/overview"
+    },
     {
       "source": "/integrations/cursor",
       "destination": "/integrations/overview#cursor"

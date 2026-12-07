@@ -1,0 +1,119 @@
+---
+title: "History, privacy, and troubleshooting"
+sidebarTitle: "History and privacy"
+description: "Browse local dictation history, recover failed recordings, review what syncs vs. stays on your Mac, and troubleshoot common issues."
+keywords:
+  [
+    "dictation",
+    "history",
+    "retention",
+    "recovery",
+    "clipboard fallback",
+    "privacy",
+    "troubleshooting",
+  ]
+---
+
+Every finished dictation stays on your Mac for quick re-copying, and failed recordings can be retried without re-speaking.
+
+## Local history
+
+Access your saved dictations from two places on your Mac:
+
+<Columns cols={2}>
+  <Card title="Settings > Dictation > History" icon="clock-rotate-left">
+    View your latest entries inline, or click **All history** to search and browse dictations grouped by day.
+  </Card>
+  <Card title="Menu bar > Recent dictations" icon="bars">
+    Click the Earmark icon in your Mac menu bar to copy any of your last five dictations or open the full history window.
+  </Card>
+</Columns>
+
+Click any entry to copy it to your clipboard, delete individual entries from the **…** menu, or click **Clear history** to permanently remove all saved dictations for your account on that Mac.
+
+### History retention
+
+Choose how long Earmark keeps local entries under **Settings > Dictation > History > Keep history**:
+
+<Card title="Keep until deleted" icon="infinity" horizontal>
+  <Badge color="green">Default</Badge> Saves dictations on your Mac until you delete individual items or clear history.
+</Card>
+
+<Card title="Keep for 24 hours" icon="clock" horizontal>
+  <Badge color="blue">Rolling window</Badge> Automatically removes local entries older than 24 hours.
+</Card>
+
+<Card title="Don't keep" icon="ban" horizontal>
+  <Badge color="gray">Off</Badge> Stops saving new history and clears existing local entries immediately.
+</Card>
+
+## Recovery and clipboard fallback
+
+<Tabs>
+  <Tab title="Retry failed dictations">
+    If a network drop or service error interrupts transcription, the floating indicator shows **Didn't catch that** with a **Try again** button.
+
+    Earmark also holds the failed audio locally for up to **10 minutes** in **Settings > Dictation > History > All history** (or **Menu bar > Recent dictations > View all…**) so you can click **Retry recording** or **Discard** without speaking again.
+  </Tab>
+  <Tab title="Clipboard fallback">
+    If an app blocks automatic pasting or focus shifts away before insertion finishes, Earmark copies the finished text to your clipboard and shows **Copied · ⌘V to paste**.
+
+    Press `⌘V` to paste it right away, or copy it again later from **History**.
+  </Tab>
+</Tabs>
+
+## Privacy
+
+<Columns cols={2}>
+  <Card title="Accidental taps never upload" icon="hand">
+    Brief lone taps or system combos like `fn` with a function key discard locally buffered audio without transmitting audio or screen context.
+  </Card>
+  <Card title="Password fields are skipped" icon="lock">
+    Earmark never reads screen context from secure fields, and macOS Secure Keyboard Entry blocks shortcut capture while a password field is focused.
+  </Card>
+  <Card title="Audio isn't retained" icon="trash">
+    Confirmed audio is sent to AssemblyAI for transcription and cleanup and is not stored afterward. Failed recordings remain locally for up to 10 minutes only for retries.
+  </Card>
+  <Card title="History stays on your Mac" icon="laptop">
+    Dictation history is saved strictly on the Mac where you dictated it and is never uploaded to Earmark's servers.
+  </Card>
+</Columns>
+
+### What syncs vs. stays local
+
+| Scope | Settings and data |
+| --- | --- |
+| **Syncs with your account** | Writing styles, dictionary words, snippets, language selection, and word/streak summary |
+| **Stays local to each Mac** | Dictation on/off switch, shortcuts, microphone choice, context switches, and dictation history |
+
+See [Security and privacy](/security-and-privacy) for how Earmark handles your data across the app.
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="Dictation isn't in Settings">
+    Open **Settings > Dictation** in the Earmark desktop app on macOS 15 or later. Windows support is coming soon, and Dictation isn't available on the web. If an app update is available, install it and check **Settings** again.
+  </Accordion>
+
+  <Accordion title="My shortcut triggers another app or doesn't respond">
+    1. **Check for a shortcut conflict.** Another dictation tool or macOS feature (such as macOS Dictation or Emoji & Symbols on `fn`) may be listening for the same key. Open **Settings > Dictation > Shortcuts** and pick another shortcut such as **Option**, or disable the shortcut in the other app.
+    2. **Check for password fields or Secure Keyboard Entry.** macOS blocks global shortcuts while a password field or a terminal with Secure Keyboard Entry is focused. Click into a regular text field and try again.
+    3. **Refresh Accessibility permission.** In **System Settings > Privacy & Security > Device Control and Data Access** (**Accessibility** on macOS 26 and earlier), turn **Earmark** off and back on, then return to Earmark. If it still doesn't respond, quit and reopen Earmark.
+  </Accordion>
+
+  <Accordion title="Text was copied instead of typed">
+    When an app blocks automatic typing or focus changes while Earmark is transcribing, Earmark copies the text to your clipboard and shows **Copied · ⌘V to paste**. Press `⌘V` to paste it, or copy it again from **Settings > Dictation > History**.
+  </Accordion>
+
+  <Accordion title="Headphone audio quality drops while dictating">
+    Open **Settings > Dictation > General** and set **Microphone** to **Auto** (or choose your Mac's built-in microphone or a wired/USB mic). Using a Bluetooth headset's built-in microphone forces macOS to briefly switch the headset into lower-quality call mode during capture.
+  </Accordion>
+
+  <Accordion title="A dictation failed with 'Didn't catch that'">
+    Click **Try again** directly on the floating indicator, or open **Settings > Dictation > History > All history** (or **Menu bar > Recent dictations > View all…**) within 10 minutes and click **Retry recording**.
+  </Accordion>
+
+  <Accordion title="Corrected spellings aren't being learned automatically">
+    Check **Settings > Dictation > Context** and make sure both **Use what's on screen** and **Learn corrected spellings** are turned on. Automatic learning also skips code editors and terminals; add technical terms manually in **Settings > Dictation > Personalization > Dictionary**.
+  </Accordion>
+</AccordionGroup>

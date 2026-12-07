@@ -1,0 +1,111 @@
+---
+title: "Writing styles"
+sidebarTitle: "Writing styles"
+description: "Set capitalization and punctuation rules independently for personal chat, work chat, email, and other apps."
+keywords:
+  [
+    "dictation",
+    "writing styles",
+    "tone",
+    "formatting",
+    "punctuation",
+    "formal",
+    "relaxed",
+    "lowercase",
+    "lively",
+  ]
+---
+
+Writing styles let you match how your dictated text looks in different kinds of apps. You might want full punctuation in email, relaxed messages in Slack, and lowercase in personal chat. Your style choices sync with your account across Macs.
+
+## App groups
+
+Open **Settings > Dictation > Personalization > Writing styles** to configure each app group independently:
+
+<Columns cols={2}>
+  <Card title="Personal chat" icon="message">
+    <Badge color="blue">Default: Relaxed</Badge>
+
+    Messages, WhatsApp, Discord, and similar messaging apps.
+  </Card>
+  <Card title="Work chat" icon="comments">
+    <Badge color="blue">Default: Relaxed</Badge>
+
+    Slack, Microsoft Teams, Google Chat, and similar team chat apps.
+  </Card>
+  <Card title="Email" icon="envelope">
+    <Badge color="green">Default: Formal</Badge>
+
+    Gmail, Apple Mail, Outlook, and similar mail clients.
+  </Card>
+  <Card title="Other" icon="sparkles">
+    <Badge color="green">Default: Formal</Badge>
+
+    ChatGPT, Claude, Grok, documents, and all other apps.
+  </Card>
+</Columns>
+
+<Note>
+**Code editors and terminals stay literal.** Earmark skips writing style adjustments in code editors and terminals so identifiers, symbols, and CLI commands aren't re-cased or re-punctuated.
+</Note>
+
+## Compare the four styles
+
+Select a style below to see how Earmark formats the same speech across each app group:
+
+<Tabs>
+  <Tab title="Formal">
+    **Sentence case and full punctuation.** Best for email, documents, and detailed prompts.
+
+    | Context | Example output |
+    | --- | --- |
+    | **Personal chat** | Want to grab coffee tomorrow? I can meet after three. |
+    | **Work chat** | Sounds good. I'll send the notes after lunch. |
+    | **Email** | Thanks for today. The proposal is on its way. |
+    | **Other** | Review Maya's PR and flag any regressions. |
+  </Tab>
+  <Tab title="Relaxed">
+    **Light punctuation, no closing period.** Feels natural for quick back-and-forth chat.
+
+    | Context | Example output |
+    | --- | --- |
+    | **Personal chat** | Want to grab coffee tomorrow? I can meet after three |
+    | **Work chat** | Sounds good, I'll send the notes after lunch |
+    | **Email** | Thanks for today, the proposal is on its way |
+    | **Other** | Review Maya's PR and flag any regressions |
+  </Tab>
+  <Tab title="lowercase">
+    **Skips capitalization and closing periods.** Leaves sentences uncapitalized with no trailing period.
+
+    | Context | Example output |
+    | --- | --- |
+    | **Personal chat** | want to grab coffee tomorrow? i can meet after three |
+    | **Work chat** | sounds good, i'll send the notes after lunch |
+    | **Email** | thanks for today, the proposal is on its way |
+    | **Other** | review maya's PR and flag any regressions |
+  </Tab>
+  <Tab title="Lively!">
+    **Adds light emphasis when you mean it.** Brings warmth to upbeat replies without overdoing exclamation points.
+
+    | Context | Example output |
+    | --- | --- |
+    | **Personal chat** | Want to grab coffee tomorrow? I can meet after three! |
+    | **Work chat** | Sounds good! I'll send the notes after lunch. |
+    | **Email** | Thanks for today! The proposal is on its way. |
+    | **Other** | Review Maya's PR and flag any regressions! |
+  </Tab>
+</Tabs>
+
+## Change a style
+
+<Steps>
+  <Step title="Open Writing styles">
+    Go to **Settings > Dictation > Personalization > Writing styles**.
+  </Step>
+  <Step title="Choose an app group">
+    Select **Personal chat**, **Work chat**, **Email**, or **Other**.
+  </Step>
+  <Step title="Preview and select">
+    Hover over any style to preview how punctuation and capitalization change, then click to save. Changes apply immediately to your next dictation.
+  </Step>
+</Steps>

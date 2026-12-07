@@ -1,0 +1,118 @@
+---
+title: "Dictation"
+sidebarTitle: "Overview"
+tag: "Mac only"
+description: "Speak into any app on your Mac and turn your voice into clean, formatted text right at your cursor."
+keywords:
+  [
+    "dictation",
+    "voice typing",
+    "speech to text",
+    "push to talk",
+    "hands-free",
+    "shortcuts",
+    "Accessibility",
+    "Device Control and Data Access",
+    "macOS",
+  ]
+---
+
+Press a shortcut anywhere on your Mac and speak naturally. Earmark removes filler words and false starts, adapts punctuation and tone to the app you're typing in, and inserts clean text straight into your active field.
+
+<Note icon="shield">
+**No server storage.** Earmark never stores your dictations on our servers. Audio is not retained after transcription, and your dictation history stays strictly on your Mac. See [History and privacy](/dictation/history-and-privacy#privacy) for details.
+</Note>
+
+## Platform availability
+
+<Columns cols={2}>
+  <Card title="macOS" icon="apple">
+    <Badge color="green">macOS 15+</Badge>
+
+    Available in the Earmark desktop app. Dictation isn't available on the web.
+  </Card>
+  <Card title="Windows" icon="windows" color="#d97706">
+    <Badge color="orange">Coming soon</Badge>
+
+    Desktop support for Windows is in development.
+  </Card>
+</Columns>
+
+## Two ways to dictate
+
+Press your shortcut anywhere on your Mac to start talking. A compact floating indicator appears while Earmark listens and transcribes.
+
+<Tabs>
+  <Tab title="Hold to talk">
+    <Badge color="green">Default: fn</Badge>
+
+    Hold your shortcut while speaking, then release to insert the text at your cursor. Brief accidental taps are ignored so lone key presses never start a recording.
+  </Tab>
+  <Tab title="Hands-free">
+    <Badge color="blue">Default: double-tap fn</Badge>
+
+    Double-tap your shortcut to keep recording without holding the key down. Press the shortcut again—or click the checkmark on the floating indicator—to finish and insert your text.
+
+    Press `Esc` or click **×** on the floating indicator to discard the recording.
+  </Tab>
+</Tabs>
+
+A single dictation can run for up to **20 minutes**. While you're dictating, Earmark briefly mutes playing media and restores it as soon as you stop.
+
+## Set up dictation
+
+<Steps>
+  <Step title="Start setup in Earmark">
+    In the Earmark desktop app, open **Settings > Dictation** and click **Set up** (or click **Set up** on the Dictation card in the sidebar).
+  </Step>
+  <Step title="Allow Microphone and Accessibility access">
+    Click **Allow** next to **Microphone** so Earmark can hear you, then click **Allow** next to **Accessibility** so Earmark can listen for your shortcut and type at your cursor.
+
+    In System Settings, open **Privacy & Security > Device Control and Data Access** (**Accessibility** on macOS 26 and earlier) and turn on the switch next to **Earmark**. Return to Earmark and click **Continue**.
+  </Step>
+  <Step title="Confirm or choose your shortcut">
+    Press `fn` to confirm the default shortcut, or click **Use a different shortcut** to record another key. If you move off `fn`, Earmark recommends **Option** or another modifier key or combination.
+
+    If another app on your Mac already uses the same key, Earmark flags the overlap so you can change the shortcut in that app or pick a different key in Earmark.
+  </Step>
+  <Step title="Try the quick practice">
+    Follow the short prompts to test a sentence, an email, and double-tapping for hands-free mode, then click **Get started**.
+  </Step>
+</Steps>
+
+Once setup finishes, Dictation works in any app while Earmark is open. Turn it off or back on anytime with the **Dictation** switch in **Settings > Dictation**.
+
+## Customize your shortcuts
+
+Open **Settings > Dictation > Shortcuts** to change your bindings:
+
+<Columns cols={2}>
+  <Card title="Hold to talk" icon="hand">
+    Click the keycap, press the key or combination you want, and release to save. Press `Esc` to cancel.
+  </Card>
+  <Card title="Hands-free" icon="repeat">
+    Click the keycap next to **Double-tap** to assign a separate shortcut, or keep the same key. Separate shortcuts can't overlap.
+  </Card>
+</Columns>
+
+Click **Reset shortcuts** anytime to restore both bindings to `fn`.
+
+## Explore dictation
+
+<Columns cols={2}>
+  <Card title="Writing styles" icon="wand-magic-sparkles" href="/dictation/writing-styles">
+    Match capitalization and punctuation to personal chat, work chat, email, and AI tools.
+  </Card>
+  <Card title="Dictionary" icon="book-bookmark" href="/dictation/dictionary">
+    Teach Earmark names, acronyms, exact corrections, and automatically learned spellings.
+  </Card>
+  <Card title="Snippets" icon="bolt" href="/dictation/snippets">
+    Expand short spoken phrases into links, sign-offs, or reusable AI prompts.
+  </Card>
+  <Card title="Audio and languages" icon="sliders" href="/dictation/audio-and-languages">
+    Configure microphones, Bluetooth auto-routing, 32 supported languages, and screen context.
+  </Card>
+  <Card title="History and privacy" icon="shield-check" href="/dictation/history-and-privacy">
+    Search local history, retry failed recordings, review privacy guarantees, and troubleshoot issues.
+  </Card>
+</Columns>
