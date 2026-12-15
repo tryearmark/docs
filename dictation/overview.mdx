@@ -1,8 +1,7 @@
 ---
 title: "Dictation"
 sidebarTitle: "Overview"
-tag: "Mac only"
-description: "Speak into any app on your Mac and turn your voice into clean, formatted text right at your cursor."
+description: "Set up voice typing on Mac or Windows. Hold a shortcut to dictate into a text field or double-tap to speak hands-free."
 keywords:
   [
     "dictation",
@@ -14,84 +13,89 @@ keywords:
     "Accessibility",
     "Device Control and Data Access",
     "macOS",
+    "Windows",
+    "Ctrl + Win",
   ]
 ---
 
-Press a shortcut anywhere on your Mac and speak naturally. Earmark removes filler words and false starts, adapts punctuation and tone to the app you're typing in, and inserts clean text straight into your active field.
-
-<Callout icon="shield-check" color="#059669">
-**Your dictations stay on your Mac.** Nothing is stored on our servers. Audio is discarded right after transcription, password fields are skipped, and your dictation history stays strictly on your device. See [History and privacy](/dictation/history-and-privacy#privacy) for details.
-</Callout>
+Click where you want to type. Hold `fn` on Mac or `Ctrl + Win` on Windows, speak, then release. Earmark removes false starts, formats what you said for the app you're using, and puts the text at your cursor.
 
 ## Platform availability
 
+Use the latest **Earmark desktop app**. Global dictation shortcuts aren't available in the web app.
+
 <Columns cols={2}>
-  <Card title="macOS" icon="apple">
-    <Badge color="green">macOS 15+</Badge>
+  <Card title="Mac" icon="apple">
+    **macOS 15 or later**
 
-    Available in the Earmark desktop app. Dictation isn't available on the web.
+    Hold `fn` to speak.
   </Card>
-  <Card title="Windows" icon="windows" color="#d97706">
-    <Badge color="orange">Coming soon</Badge>
+  <Card title="Windows" icon="windows">
+    **Windows 10 version 1903 or later (x64) or Windows 11 (x64 or Arm64 with x64 emulation)**
 
-    Desktop support for Windows is in development.
+    Hold `Ctrl + Win` together. Either side of the keyboard works. `Win` is the Windows logo key.
   </Card>
 </Columns>
 
 ## Two ways to dictate
 
-Press your shortcut anywhere on your Mac to start talking. A compact floating indicator appears while Earmark listens and transcribes.
-
 <Tabs>
   <Tab title="Hold to talk">
-    Hold your shortcut (default `fn`) while speaking, then release to insert the text at your cursor. Brief accidental taps are ignored so lone key presses never start a recording.
+    Hold your shortcut while you speak. Release it to finish. If you move to another text field while speaking, Earmark uses the field selected when you let go.
   </Tab>
   <Tab title="Hands-free">
-    Double-tap your shortcut (default `fn`) to keep recording without holding the key down. Press the shortcut again—or click the checkmark on the floating indicator—to finish and insert your text.
+    Double-tap your shortcut to start. Press it once more or click the checkmark on the floating indicator to finish. On Windows, tap both keys together each time.
 
-    Press `Esc` or click **×** on the floating indicator to discard the recording.
+    Press `Esc` or click **×** on the indicator to discard the recording.
   </Tab>
 </Tabs>
 
-A single dictation can run for up to **20 minutes**. While you're dictating, Earmark briefly mutes playing media and restores it as soon as you stop.
+You can dictate for up to **20 minutes** at a time. The indicator stays on the display where you started. Keep the destination in focus while Earmark finishes. If you see **Copied**, press `Command + V` on Mac or `Ctrl + V` on Windows to paste.
 
 ## Set up dictation
 
 <Steps>
   <Step title="Start setup in Earmark">
-    In the Earmark desktop app, open **Settings > Dictation** and click **Set up** (or click **Set up** on the Dictation card in the sidebar).
+    Open **Settings > Dictation** and click **Set up**. You can also start from the Dictation card in the sidebar.
   </Step>
-  <Step title="Allow Microphone and Accessibility access">
-    Click **Allow** next to **Microphone** so Earmark can hear you, then click **Allow** next to **Accessibility** so Earmark can listen for your shortcut and type at your cursor.
+  <Step title="Allow access">
+    Click **Allow** next to **Microphone**.
 
-    In System Settings, open **Privacy & Security > Device Control and Data Access** (**Accessibility** on macOS 26 and earlier) and turn on the switch next to **Earmark**. Return to Earmark and click **Continue**.
+    On Mac, also allow **Accessibility** so Earmark can listen for your shortcut and type at your cursor. In System Settings, open **Privacy & Security > Device Control and Data Access** (**Accessibility** on macOS 26 and earlier) and turn on **Earmark**. Return to Earmark and click **Continue**.
   </Step>
-  <Step title="Confirm or choose your shortcut">
-    Press `fn` to confirm the default shortcut, or click **Use a different shortcut** to record another key. If you move off `fn`, Earmark recommends **Option** or another modifier key or combination.
+  <Step title="Check your shortcut">
+    Hold the shortcut shown until you see the checkmark. To choose your own, click **Use a different shortcut**, press the keys, then release them. If Earmark accepts the combination, press and hold it again to check for conflicts.
 
-    If another app on your Mac already uses the same key, Earmark flags the overlap so you can change the shortcut in that app or pick a different key in Earmark.
+    If another app also starts listening, change its shortcut or choose a different one in Earmark.
   </Step>
-  <Step title="Try the quick practice">
-    Follow the short prompts to test a sentence, an email, and double-tapping for hands-free mode, then click **Get started**.
+  <Step title="Practice both ways">
+    Try a sentence, then dictate an email hands-free. Click **Get started** when you're done. To practice again, open **Settings > Dictation > General** and click **Replay setup**.
   </Step>
 </Steps>
 
-Once setup finishes, Dictation works in any app while Earmark is open. Turn it off or back on anytime with the **Dictation** switch in **Settings > Dictation**.
+<Tip icon="headphones">
+  **Using AirPods or another Bluetooth headset?** Leave **Microphone** set to **Auto** in **Settings > Dictation > General**. When possible, Earmark uses a separate microphone to help preserve your headphone audio quality. [See how Auto chooses a microphone](/dictation/audio-and-languages#microphone).
+</Tip>
+
+Keep Earmark open while you dictate. You can turn Dictation off or back on in **Settings > Dictation**.
 
 ## Customize your shortcuts
 
-Open **Settings > Dictation > Shortcuts** to change your bindings:
+Open **Settings > Dictation > Shortcuts**. Click the keycap for **Hold to talk** or **Double-tap**, press the keys you want, then release to save. Press `Esc` to cancel.
 
-<Columns cols={2}>
-  <Card title="Hold to talk" icon="hand">
-    Click the keycap, press the key or combination you want, and release to save. Press `Esc` to cancel.
-  </Card>
-  <Card title="Hands-free" icon="repeat">
-    Click the keycap next to **Double-tap** to assign a separate shortcut, or keep the same key. Separate shortcuts can't overlap.
-  </Card>
-</Columns>
+You can use the same shortcut for both modes or choose separate shortcuts that don't overlap. Earmark reserves `Command + K` and `Ctrl + K` for Quick Search. On Mac, combine `Command` with another key. On Windows, `Ctrl` and `Win` each need a second key.
 
-Click **Reset shortcuts** anytime to restore both bindings to `fn`.
+Click **Reset shortcuts** to return to `fn` on Mac or `Ctrl + Win` on Windows.
+
+## Dictate during a meeting
+
+Earmark quiets playback while you dictate and restores it when you finish or cancel. During meeting capture, Earmark pauses your microphone in its own transcript while continuing to capture the other speakers.
+
+<Warning>
+  **Mute yourself in Zoom, Meet, or Teams before dictating privately.** Earmark doesn't mute your microphone for other people on the call.
+</Warning>
+
+Your [dictation history](/dictation/history-and-privacy) stays on the computer where you dictated.
 
 ## See your dictation pace
 
