@@ -7,6 +7,7 @@ keywords:
     "dictation",
     "microphone",
     "Bluetooth",
+    "AirPods",
     "languages",
     "auto-detect",
     "multilingual",
@@ -18,18 +19,19 @@ Fine-tune which microphone Earmark listens to, which languages it transcribes, a
 
 ## Microphone
 
-Configure your input device under **Settings > Dictation > General > Microphone**.
-
-- **Auto (default):** Picks the best available microphone automatically.
-- **Specific input:** Select a wired, USB, or external microphone directly. If that device is later disconnected, Earmark falls back to **Auto** automatically.
+Open **Settings > Dictation > General > Microphone** on your Mac or Windows PC.
 
 <Tip icon="headphones">
-**Using Bluetooth headphones?** Leave **Microphone** set to **Auto**. When your Mac's default input is a Bluetooth headset, **Auto** prefers a non-Bluetooth microphone (such as your Mac's built-in mic) so your headphones keep crisp stereo playback instead of dropping into lower-quality headset call mode while you dictate.
+  **For AirPods and other Bluetooth headsets, we recommend Auto.** When your default input is a Bluetooth headset, Earmark looks for a separate microphone, such as a laptop mic or a USB mic. This helps keep your headphones in high-quality playback mode.
 </Tip>
+
+Look at the name next to **Auto** to see which microphone Earmark selected. For example, **Auto (MacBook Pro Microphone)** means you can listen through your AirPods and speak into your Mac.
+
+If the headset is the only available microphone, Auto can still use it. To always speak into the headset when it's connected, select its microphone directly. If a preferred microphone disconnects, Earmark tries your other preferred microphones in order, then falls back to Auto.
 
 ## Languages
 
-Configure dictation languages under **Settings > Dictation > General > Languages** (English is selected by default). Your language selection syncs with your account across Macs.
+Configure dictation languages under **Settings > Dictation > General > Languages** (English is selected by default). Your language selection syncs with your account across your devices.
 
 <Columns cols={2}>
   <Card title="Specific languages" icon="language">
