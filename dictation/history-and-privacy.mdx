@@ -1,118 +1,38 @@
 ---
-title: "History, privacy, and troubleshooting"
+title: "History and privacy"
 sidebarTitle: "History and privacy"
-description: "Browse local dictation history, recover failed recordings, see what syncs across devices, and troubleshoot common issues."
-keywords:
-  [
-    "dictation",
-    "history",
-    "retention",
-    "recovery",
-    "clipboard fallback",
-    "privacy",
-    "troubleshooting",
-  ]
+description: "Find, copy, or delete past dictations and choose how long to keep them."
+keywords: ["dictation", "history", "privacy", "clipboard"]
 ---
 
-Use **History** to copy a previous dictation or retry a failed recording on the computer where you dictated.
+## Find a past dictation
 
-## Local history
+Open **Settings > Dictation > History** and click an entry to copy it. Choose **All history** to search.
 
-Open **Settings > Dictation > History** for your latest entries. Click **All history** to search or browse by day.
+For your last five dictations, open **Recent dictations** from Earmark's menu bar icon on Mac or system tray icon on Windows.
 
-You can also open **Recent dictations** from the Earmark menu bar icon on Mac or the system tray icon on Windows. Click one of the last five entries to copy it. **View all…** opens the History section in Dictation settings.
+<Tip>
+  If you see **Copied**, click where you want the text and press `Command + V` on Mac or `Ctrl + V` on Windows.
+</Tip>
 
-Click any entry to copy it, delete individual entries from the **…** menu, or click **Clear history** to permanently remove saved dictations for your account on this computer.
+## Manage your history
 
-### History retention
+Under **Keep history**, choose **Keep until deleted**, **Keep for 24 hours**, or **Don't keep**. Choosing **Don't keep** also clears your existing history.
 
-Choose how long Earmark keeps local entries under **Settings > Dictation > History > Keep history** (**Keep until deleted** is selected by default):
+To delete one entry, open its **…** menu. To remove everything on this computer, click **Clear history**.
 
-<Card title="Keep until deleted" icon="infinity" horizontal>
-  Saves dictations on this computer until you delete individual items or clear history.
-</Card>
+## What stays private
 
-<Card title="Keep for 24 hours" icon="clock" horizontal>
-  Automatically removes local entries older than 24 hours.
-</Card>
+Your dictation history stays on this computer. Your dictionary, snippets, writing styles, and language choices sync across devices.
 
-<Card title="Don't keep" icon="ban" horizontal>
-  Stops saving new history and clears existing local entries immediately.
-</Card>
+Earmark uses AssemblyAI to turn speech into text. You can turn off [on-screen context](/dictation/audio-and-languages#use-whats-on-screen) in **Settings > Dictation > Context**.
 
-## Recovery and clipboard fallback
+## During a meeting
 
-<Tabs>
-  <Tab title="Retry failed dictations">
-    If a network drop or service error interrupts transcription, the floating indicator shows **Didn't catch that** with a **Try again** button.
-
-    Earmark keeps failed audio on this computer for up to **10 minutes**. Open **Settings > Dictation > History > All history** to **Retry recording** or **Discard**.
-  </Tab>
-  <Tab title="Clipboard fallback">
-    If there's no editable field, an app blocks insertion, or you switch fields after you finish speaking, you may see **Copied**. Click where you want the text and press `Command + V` on Mac or `Ctrl + V` on Windows. You can also copy the text again from **History** if it's saved.
-  </Tab>
-</Tabs>
-
-## Privacy
-
-<Columns cols={2}>
-  <Card title="Accidental taps never upload" icon="hand">
-    Brief lone taps or system combos like `fn` with a function key discard locally buffered audio without transmitting audio or screen context.
-  </Card>
-  <Card title="Password fields are skipped" icon="lock">
-    Earmark never reads screen context from secure fields, and macOS Secure Keyboard Entry blocks shortcut capture while a password field is focused.
-  </Card>
-  <Card title="Audio isn't retained" icon="trash">
-    Confirmed audio is sent to AssemblyAI for transcription and cleanup and is not stored afterward. Failed recordings remain locally for up to 10 minutes only for retries.
-  </Card>
-  <Card title="History stays on this computer" icon="laptop">
-    Dictation history is saved on the device where you dictated it and is never uploaded to Earmark's servers.
-  </Card>
-</Columns>
-
-### Dictating while Earmark captures a meeting
-
-Earmark leaves your local microphone out of its meeting transcript while you dictate. Other speakers can still appear in the transcript. When you finish or cancel, Earmark resumes your microphone for meeting capture.
+Earmark leaves your microphone out of its meeting transcript while you dictate. It continues to capture other speakers.
 
 <Warning>
-  To keep other participants from hearing you, mute yourself in your call app before you speak. Muting playback on your computer doesn't mute you in the call.
+  Mute yourself in your call app before dictating privately. Earmark doesn't mute you for other participants.
 </Warning>
 
-### What syncs vs. stays local
-
-| Scope | Settings and data |
-| --- | --- |
-| **Syncs with your account** | Writing styles, dictionary words, snippets, language selection, and word/streak summary |
-| **Stays on this computer** | Dictation on/off switch, shortcuts, microphone choice, context switches, and dictation history |
-
-See [Security and privacy](/security-and-privacy) for how Earmark handles your data across the app.
-
-## Troubleshooting
-
-<AccordionGroup>
-  <Accordion title="Dictation isn't in Settings">
-    Install the latest desktop update and reopen Earmark. Check the [supported Mac and Windows versions](/dictation/overview#platform-availability). Dictation isn't available in the browser.
-  </Accordion>
-
-  <Accordion title="My shortcut triggers another app or doesn't respond">
-    1. Click a regular text field and hold `fn` on Mac or `Ctrl + Win` on Windows. If you changed the shortcut, use the one shown in **Settings > Dictation > Shortcuts**.
-    2. If another app starts listening too, change one of the shortcuts. You can check it again under **Settings > Dictation > General > Replay setup**.
-    3. On Windows, make sure desktop apps can use your microphone in Windows microphone privacy settings. On Mac, check Earmark's **Microphone** and **Accessibility** permissions under **System Settings > Privacy & Security**. On newer Macs, look for **Device Control and Data Access**. Secure Keyboard Entry can block the shortcut.
-  </Accordion>
-
-  <Accordion title="Text was copied instead of typed">
-    Click where you want the text and press `Command + V` on Mac or `Ctrl + V` on Windows. Next time, focus the field before you finish speaking and keep it selected until the text appears.
-  </Accordion>
-
-  <Accordion title="Headphone audio quality drops while dictating">
-    For AirPods or another Bluetooth headset, set **Settings > Dictation > General > Microphone** to **Auto**. Check the microphone name beside Auto. If it still shows the headset, try connecting a USB microphone. [Learn how Auto works](/dictation/audio-and-languages#microphone).
-  </Accordion>
-
-  <Accordion title="A dictation failed with 'Didn't catch that'">
-    Click **Try again** directly on the floating indicator, or open **Settings > Dictation > History > All history** within 10 minutes and click **Retry recording**.
-  </Accordion>
-
-  <Accordion title="Corrected spellings aren't being learned automatically">
-    Check **Settings > Dictation > Context** and make sure both **Use what's on screen** and **Learn corrected spellings** are turned on. Automatic learning also skips code editors and terminals; add technical terms manually in **Settings > Dictation > Personalization > Dictionary**.
-  </Accordion>
-</AccordionGroup>
+[Learn more about security and privacy](/security-and-privacy).

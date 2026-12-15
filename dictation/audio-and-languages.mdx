@@ -1,46 +1,23 @@
 ---
-title: "Audio, languages, and context"
+title: "Audio and languages"
 sidebarTitle: "Audio and languages"
-description: "Configure your dictation microphone, Bluetooth auto-routing, 32 supported languages, and optional on-screen context."
-keywords:
-  [
-    "dictation",
-    "microphone",
-    "Bluetooth",
-    "AirPods",
-    "languages",
-    "auto-detect",
-    "multilingual",
-    "screen context",
-  ]
+description: "Choose a microphone, select your languages, and decide whether Earmark can use nearby text to help with spelling."
+keywords: ["dictation", "microphone", "Bluetooth", "AirPods", "languages", "auto-detect", "screen context"]
 ---
-
-Fine-tune which microphone Earmark listens to, which languages it transcribes, and whether it uses nearby on-screen text to improve spelling accuracy.
 
 ## Microphone
 
-Open **Settings > Dictation > General > Microphone** on your Mac or Windows PC.
+Open **Settings > Dictation > General > Microphone** to choose the mic you want to use.
 
 <Tip icon="headphones">
-  **For AirPods and other Bluetooth headsets, we recommend Auto.** When your default input is a Bluetooth headset, Earmark looks for a separate microphone, such as a laptop mic or a USB mic. This helps keep your headphones in high-quality playback mode.
+  **For AirPods and other Bluetooth headsets, we recommend Auto.** When possible, Earmark uses a separate microphone to keep your headphones sounding clear.
 </Tip>
 
-Look at the name next to **Auto** to see which microphone Earmark selected. For example, **Auto (MacBook Pro Microphone)** means you can listen through your AirPods and speak into your Mac.
-
-If the headset is the only available microphone, Auto can still use it. To always speak into the headset when it's connected, select its microphone directly. If a preferred microphone disconnects, Earmark tries your other preferred microphones in order, then falls back to Auto.
+The name next to **Auto** shows which microphone is in use. To speak into your headset, select it directly.
 
 ## Languages
 
-Configure dictation languages under **Settings > Dictation > General > Languages** (English is selected by default). Your language selection syncs with your account across your devices.
-
-<Columns cols={2}>
-  <Card title="Specific languages" icon="language">
-    Pick one or more of the 32 supported languages for the highest recognition accuracy when you dictate in known languages.
-  </Card>
-  <Card title="Auto-detect" icon="globe">
-    Dictate across supported languages without manually switching settings between messages.
-  </Card>
-</Columns>
+In **Settings > Dictation > General > Languages**, choose the languages you speak or select **Auto-detect** to switch between them automatically.
 
 <Accordion title="View all 32 supported languages">
 Afrikaans, Arabic, Cantonese, Catalan, Danish, Dutch, English, Estonian, Finnish, French, Galician, German, Hebrew, Hindi, Italian, Japanese, Korean, Mandarin, Marathi, Norwegian, Norwegian Nynorsk, Persian, Portuguese, Romanian, Russian, Spanish, Swedish, Turkish, Urdu, Vietnamese, Xhosa, and Zulu.
@@ -48,8 +25,6 @@ Afrikaans, Arabic, Cantonese, Catalan, Danish, Dutch, English, Estonian, Finnish
 
 ## Use what's on screen
 
-Enabled by default under **Settings > Dictation > Context**, **Use what's on screen** reads nearby text in your active app so Earmark accurately spells people's names, `@handles`, ticket IDs, and technical terms already visible in front of you.
+Earmark can use nearby text to help spell names and terms. It skips password fields.
 
-<Note icon="lock">
-**Password fields are never read.** Earmark skips secure text inputs, and macOS Secure Keyboard Entry prevents reading or capturing inside password fields. Turning off **Use what's on screen** also disables [automatic spelling learning](/dictation/dictionary#automatic-spelling-learning).
-</Note>
+Turn this off in **Settings > Dictation > Context**. This also turns off [automatic spelling learning](/dictation/dictionary#automatic-spelling-learning).

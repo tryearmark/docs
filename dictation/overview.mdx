@@ -1,28 +1,15 @@
 ---
 title: "Dictation"
 sidebarTitle: "Overview"
-description: "Set up voice typing on Mac or Windows. Hold a shortcut to dictate into a text field or double-tap to speak hands-free."
-keywords:
-  [
-    "dictation",
-    "voice typing",
-    "speech to text",
-    "push to talk",
-    "hands-free",
-    "shortcuts",
-    "Accessibility",
-    "Device Control and Data Access",
-    "macOS",
-    "Windows",
-    "Ctrl + Win",
-  ]
+description: "Speak instead of typing on Mac or Windows. Earmark removes false starts and formats your text for the app you’re using."
+keywords: ["dictation", "voice typing", "speech to text", "hands-free", "Mac", "Windows", "Ctrl + Win"]
 ---
 
-Click where you want to type. Hold `fn` on Mac or `Ctrl + Win` on Windows, speak, then release. Earmark removes false starts, formats what you said for the app you're using, and puts the text at your cursor.
+In the Earmark desktop app, open **Settings > Dictation** and click **Set up**. Allow microphone access and follow the prompts. On Mac, also allow **Accessibility**.
 
-## Platform availability
+## How to dictate
 
-Use the latest **Earmark desktop app**. Global dictation shortcuts aren't available in the web app.
+Click where you want to type, then use your shortcut.
 
 <Columns cols={2}>
   <Card title="Mac" icon="apple">
@@ -31,94 +18,36 @@ Use the latest **Earmark desktop app**. Global dictation shortcuts aren't availa
     Hold `fn` to speak.
   </Card>
   <Card title="Windows" icon="windows">
-    **Windows 10 version 1903 or later (x64) or Windows 11 (x64 or Arm64 with x64 emulation)**
+    **Windows 10 or later**
 
-    Hold `Ctrl + Win` together. Either side of the keyboard works. `Win` is the Windows logo key.
+    Hold `Ctrl + Win` together to speak.
   </Card>
 </Columns>
 
-## Two ways to dictate
+Let go to insert the text at your cursor.
 
-<Tabs>
-  <Tab title="Hold to talk">
-    Hold your shortcut while you speak. Release it to finish. If you move to another text field while speaking, Earmark uses the field selected when you let go.
-  </Tab>
-  <Tab title="Hands-free">
-    Double-tap your shortcut to start. Press it once more or click the checkmark on the floating indicator to finish. On Windows, tap both keys together each time.
+**Prefer hands-free?** Double-tap your shortcut to start. Press it again to finish.
 
-    Press `Esc` or click **×** on the indicator to discard the recording.
-  </Tab>
-</Tabs>
+## Shortcuts
 
-You can dictate for up to **20 minutes** at a time. The indicator stays on the display where you started. Keep the destination in focus while Earmark finishes. If you see **Copied**, press `Command + V` on Mac or `Ctrl + V` on Windows to paste.
-
-## Set up dictation
-
-<Steps>
-  <Step title="Start setup in Earmark">
-    Open **Settings > Dictation** and click **Set up**. You can also start from the Dictation card in the sidebar.
-  </Step>
-  <Step title="Allow access">
-    Click **Allow** next to **Microphone**.
-
-    On Mac, also allow **Accessibility** so Earmark can listen for your shortcut and type at your cursor. In System Settings, open **Privacy & Security > Device Control and Data Access** (**Accessibility** on macOS 26 and earlier) and turn on **Earmark**. Return to Earmark and click **Continue**.
-  </Step>
-  <Step title="Check your shortcut">
-    Hold the shortcut shown until you see the checkmark. To choose your own, click **Use a different shortcut**, press the keys, then release them. If Earmark accepts the combination, press and hold it again to check for conflicts.
-
-    If another app also starts listening, change its shortcut or choose a different one in Earmark.
-  </Step>
-  <Step title="Practice both ways">
-    Try a sentence, then dictate an email hands-free. Click **Get started** when you're done. To practice again, open **Settings > Dictation > General** and click **Replay setup**.
-  </Step>
-</Steps>
+Open **Settings > Dictation > Shortcuts** and choose the keys you want to use. To practice, go to **General** and click **Replay setup**.
 
 <Tip icon="headphones">
-  **Using AirPods or another Bluetooth headset?** Leave **Microphone** set to **Auto** in **Settings > Dictation > General**. When possible, Earmark uses a separate microphone to help preserve your headphone audio quality. [See how Auto chooses a microphone](/dictation/audio-and-languages#microphone).
+  Using AirPods or another Bluetooth headset? We recommend setting [Microphone to Auto](/dictation/audio-and-languages#microphone) for better sound quality.
 </Tip>
-
-Keep Earmark open while you dictate. You can turn Dictation off or back on in **Settings > Dictation**.
-
-## Customize your shortcuts
-
-Open **Settings > Dictation > Shortcuts**. Click the keycap for **Hold to talk** or **Double-tap**, press the keys you want, then release to save. Press `Esc` to cancel.
-
-You can use the same shortcut for both modes or choose separate shortcuts that don't overlap. Earmark reserves `Command + K` and `Ctrl + K` for Quick Search. On Mac, combine `Command` with another key. On Windows, `Ctrl` and `Win` each need a second key.
-
-Click **Reset shortcuts** to return to `fn` on Mac or `Ctrl + Win` on Windows.
 
 ## Dictate during a meeting
 
-Earmark quiets playback while you dictate and restores it when you finish or cancel. During meeting capture, Earmark pauses your microphone in its own transcript while continuing to capture the other speakers.
+While you dictate, Earmark quiets playback and keeps your voice out of its meeting transcript. Playback resumes when you finish.
 
 <Warning>
-  **Mute yourself in Zoom, Meet, or Teams before dictating privately.** Earmark doesn't mute your microphone for other people on the call.
+  **Mute yourself in your call app first** if you want to dictate privately. Other people can still hear you when you're unmuted.
 </Warning>
 
-Your [dictation history](/dictation/history-and-privacy) stays on the computer where you dictated.
+## Learn more
 
-## See your dictation pace
-
-Open **Settings > Dictation** to see how many words you produce per minute of recorded audio.
-
-The comparison uses a fixed typing benchmark of 40 words per minute. It doesn’t measure your personal typing speed.
-
-## Explore dictation
-
-<Columns cols={2}>
-  <Card title="Writing styles" icon="wand-magic-sparkles" href="/dictation/writing-styles">
-    Match capitalization and punctuation to personal chat, work chat, email, and AI tools.
-  </Card>
-  <Card title="Dictionary" icon="book-bookmark" href="/dictation/dictionary">
-    Teach Earmark names, acronyms, exact corrections, and automatically learned spellings.
-  </Card>
-  <Card title="Snippets" icon="bolt" href="/dictation/snippets">
-    Expand short spoken phrases into links, sign-offs, or reusable AI prompts.
-  </Card>
-  <Card title="Audio and languages" icon="sliders" href="/dictation/audio-and-languages">
-    Configure microphones, Bluetooth auto-routing, 32 supported languages, and screen context.
-  </Card>
-  <Card title="History and privacy" icon="shield-check" href="/dictation/history-and-privacy">
-    Search local history, retry failed recordings, review privacy guarantees, and troubleshoot issues.
-  </Card>
-</Columns>
+- [Choose a writing style](/dictation/writing-styles)
+- [Add names to your dictionary](/dictation/dictionary)
+- [Save phrases as snippets](/dictation/snippets)
+- [Choose a microphone or language](/dictation/audio-and-languages)
+- [Manage history and privacy](/dictation/history-and-privacy)
