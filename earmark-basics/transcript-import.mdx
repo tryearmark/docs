@@ -1,123 +1,46 @@
 ---
-title: "Import a transcript"
-sidebarTitle: "Import transcript"
-description: "Import a transcript from another tool to create an Earmark meeting. Set its date, search it, and generate artifacts like any recorded meeting."
-keywords:
-  [
-    "import transcript",
-    "transcript import",
-    "external transcript",
-    "edit transcript",
-    "backdate meeting",
-    "create meeting from transcript",
-    "migrate transcripts",
-  ]
+title: "Import transcripts"
+description: "Bring past meetings from Granola, Wispr Flow, or a text file into your private Earmark meeting history."
+keywords: ["import transcripts", "Granola", "Wispr Flow", "past meetings", "CSV", "ZIP"]
 ---
 
-## What it does
+Open **Settings > Import transcripts** in the workspace where you want to keep your meetings.
 
-Transcript import creates a regular Earmark meeting from text you already have. The imported meeting is fully searchable, accepts templates and artifacts, and lives in your meeting history the same way a recorded meeting does. The only difference is that the transcript came from outside Earmark.
+## Import from Granola or Wispr Flow
 
-<Frame caption="Import transcript dialog">
-  <div
-    style={{
-      backgroundImage: 'url(/images/background-blue.png)',
-      backgroundSize: 'cover',
-      backgroundPosition: 'center',
-      borderRadius: '1rem',
-      padding: '4%',
-    }}
-  >
-    <div
-      style={{
-        borderRadius: '0.875rem',
-        overflow: 'hidden',
-        boxShadow: '0 24px 60px rgba(15, 23, 42, 0.28)',
-      }}
-    >
-      <img
-        src="/images/import-transcript.png"
-        alt="Import transcript dialog with fields for meeting title, date, time started, and pasted transcript text."
-        style={{ width: '100%', display: 'block' }}
-      />
-    </div>
-  </div>
-</Frame>
+<Tabs>
+  <Tab title="Granola">
+    1. In Granola, open **Settings > Profile** and click **Generate CSV**.
+    2. Choose the workspaces to include in your [Granola export](https://docs.granola.ai/help-center/sharing/exporting-notes).
+    3. Download the CSV from Granola's email. You can leave it zipped.
+    4. In Earmark, choose **Granola** and drag in the file or click **Choose files**.
+  </Tab>
+  <Tab title="Wispr Flow">
+    1. In the Wispr Flow desktop app, open **Settings > Data and Privacy**.
+    2. Next to **Download your data**, click **Request a copy**. Select **Meetings** and confirm.
+    3. When your [Wispr Flow export](https://docs.wisprflow.ai/articles/8254696706-data-requests-get-a-copy-of-your-data-or-ask-us-to-delete-it) is ready, click **Download** in the same settings.
+    4. In Earmark, choose **Wispr Flow** and drag in the ZIP or click **Choose files**.
+  </Tab>
+</Tabs>
 
-## When to use it
+### Review your meetings
 
-- **The conversation was captured somewhere else.** Bring transcripts in from another transcription tool, a video platform, or hand-typed notes so the meeting lives next to the rest of your team's history.
-- **The meeting happened in the past.** Date and time accept any timestamp, so a backfilled meeting lands at the moment it actually took place rather than the moment of import.
-- **You need to edit a transcript.** Earmark transcripts are intentionally locked once captured. To make corrections, copy the transcript, edit it offline, and reimport the cleaned version as a new meeting.
+Uncheck any meetings you want to leave out. Click a meeting to preview its transcript and any notes or summary included in the export. To correct the title, date, or start time, edit the details and click **Save details**.
 
-## How to import
+Click **Import** to add the selected meetings. Keep Earmark open until the import finishes. You can close Settings and keep working.
 
-<Steps>
-<Step title="Open the import dialog">
-From the main screen or any meeting, open the **...** menu in the header and select **Import transcript**.
+If you close Earmark early, choose the same export again. Earmark skips meetings it already imported.
 
-<Frame caption="Import transcript in the header menu">
-  <div
-    style={{
-      backgroundImage: 'url(/images/background-blue.png)',
-      backgroundSize: 'cover',
-      backgroundPosition: 'center',
-      borderRadius: '1rem',
-      padding: '4%',
-    }}
-  >
-    <div
-      style={{
-        borderRadius: '0.875rem',
-        overflow: 'hidden',
-        boxShadow: '0 24px 60px rgba(15, 23, 42, 0.28)',
-      }}
-    >
-      <img
-        src="/images/header-menu.png"
-        alt="Header menu opened from the meeting header showing the Import transcript option."
-        style={{ width: '100%', display: 'block' }}
-      />
-    </div>
-  </div>
-</Frame>
-</Step>
-<Step title="Fill in the meeting details">
-Add a meeting title, then set the date and time the meeting actually started. Both can be in the past.
-</Step>
-<Step title="Paste the transcript">
-Paste the transcript text. The imported meeting works with templates and artifacts the same way a recorded meeting does.
-</Step>
-<Step title="Import">
-Click **Import**. Earmark creates the meeting and opens it. From there you can run templates, generate artifacts, and share output like any other meeting.
-</Step>
-</Steps>
+## Import a transcript manually
 
-## Edit a transcript by reimporting
+1. Choose **Import a transcript manually**.
+2. Paste just the transcript or click **Choose text file** to upload a `.txt` file.
+3. Enter a title and set the date and time the meeting started. Click **Import transcript**.
 
-Earmark locks transcripts so artifacts always trace back to a verifiable source. When you do need to fix something — for example, redacting a section before generating artifacts on top of it — reimport is the supported path.
+If you're correcting a transcript, edit your copy first. Importing the edited text creates a separate meeting.
 
-<Steps>
-<Step title="Copy the existing transcript">
-Open the meeting you want to fix and copy its transcript text.
-</Step>
-<Step title="Edit it offline">
-Paste it into a text editor, make your changes, then copy the cleaned version.
-</Step>
-<Step title="Import as a new meeting">
-Open the Import transcript dialog and paste the corrected text. Reuse the original meeting's title, date, and time so it lands in the same spot in your history.
-</Step>
-<Step title="Delete the original">
-Once you've confirmed the imported meeting looks right, delete the original. It stays in **Recently deleted** for 30 days in case you change your mind.
-</Step>
-</Steps>
+## Find your meetings
 
-<Note>
-Imported meetings behave identically to recorded ones. They appear in your meeting history at the date you set, are searchable from the [command menu](/earmark-basics/meeting-history#search-with-the-command-menu), and accept artifacts, templates, and tasks like any other meeting.
-</Note>
+In the sidebar, click **More** under **Recent meetings** to search your [meeting history](/earmark-basics/meeting-history) by title. Look under the original meeting date, even if you imported it today.
 
-<AccordionGroup>
-  <Accordion icon="eye" title="When this is useful">
-    Migrating a backlog of meetings from another tool, capturing a session that wasn't recorded in Earmark, or correcting a transcript before generating artifacts on top of it. Anywhere the source-of-truth text already exists and you want it to live in Earmark.
-  </Accordion>
-</AccordionGroup>
+Open a meeting and click [Chat](/earmark-basics/chat#chat-with-a-meeting) to ask a question like "What did we decide, and who agreed to follow up?"
