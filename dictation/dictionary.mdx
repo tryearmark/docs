@@ -14,7 +14,17 @@ keywords:
   ]
 ---
 
+import { Showcase } from "/snippets/showcase.jsx";
+
 Add people's names, product names, acronyms, and short 1–4 word phrases to your **Dictionary** so Earmark spells them reliably every time you dictate. Your dictionary holds up to **70 words** and syncs with your account across your Mac and Windows devices.
+
+<Showcase>
+  <img
+    src="/images/dictation/dictionary.webp"
+    alt="Dictionary with four saved entries, including PostHog and a rule that replaces go-to-market with GTM. The Add button is at the top right."
+    className="w-full"
+  />
+</Showcase>
 
 ## Three ways dictionary entries work
 
@@ -37,10 +47,18 @@ Add people's names, product names, acronyms, and short 1–4 word phrases to you
     Go to **Settings > Dictation > Personalization > Dictionary** and click **Add**.
   </Step>
   <Step title="Enter the word">
-    Type the correct spelling (1–4 words) under **Word**, such as `Kaitlynn` or `KubeCon`.
+    Type the correct spelling (1–4 words) under **Word**, such as `Kaitlynn` or `PostHog`.
   </Step>
   <Step title="Optionally add an exact replacement">
     Turn on **Correct a misspelling** if you always want one phrase replaced with another. Enter the original phrase under **From** (for example, `go-to-market`) and the replacement under **To** (`GTM`).
+
+    <Showcase maxWidth="512px">
+      <img
+        src="/images/dictation/spelling-correction.webp"
+        alt="Add word with Correct a misspelling on, go-to-market in the From field, and GTM in the To field."
+        className="w-full"
+      />
+    </Showcase>
   </Step>
   <Step title="Save">
     Click **Add word**. Your dictionary updates immediately and syncs with your account.

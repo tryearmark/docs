@@ -1,7 +1,7 @@
 ---
 title: "Snippets"
 sidebarTitle: "Snippets"
-description: "Map short spoken phrases to links, email sign-offs, or multi-line AI prompts that expand automatically when you dictate."
+description: "Use a short spoken phrase to insert a link, a meeting follow-up, or a multi-line AI prompt when you dictate."
 keywords:
   [
     "dictation",
@@ -12,6 +12,8 @@ keywords:
     "templates",
   ]
 ---
+
+import { Showcase } from "/snippets/showcase.jsx";
 
 Snippets let you say a short trigger phrase and have Earmark insert saved text, links, or multi-line AI prompts. You can save up to **300 snippets** (up to **2,000 characters** each), and your snippets sync with your account across your Mac and Windows devices.
 
@@ -26,6 +28,14 @@ Snippets let you say a short trigger phrase and have Earmark insert saved text, 
   </Step>
   <Step title="Enter the replacement text">
     Under **Earmark types**, enter the exact text, URL, or multi-line template Earmark should insert.
+
+    <Showcase maxWidth="448px">
+      <img
+        src="/images/dictation/add-snippet.webp"
+        alt="Add snippet with “my booking link” under When you say and a Cal.com scheduling link under Earmark types."
+        className="w-full"
+      />
+    </Showcase>
   </Step>
   <Step title="Save">
     Click **Add snippet** or press `Command + Enter` on Mac or `Ctrl + Enter` on Windows.
@@ -44,15 +54,15 @@ Snippets let you say a short trigger phrase and have Earmark insert saved text, 
     https://cal.com/your-name/30min
     ```
   </Tab>
-  <Tab title="Email sign-off">
-    **When you say:** `my intro sign off`
+  <Tab title="Meeting follow-up">
+    **When you say:** `meeting follow-up`
 
     **Earmark types:**
 
     ```text
-    Best,
-    Alex Rivera
-    Product Lead at Acme
+    Thanks for making time today.
+
+    I’ll send the notes and next steps this afternoon.
     ```
   </Tab>
   <Tab title="Reusable AI prompt">

@@ -1,10 +1,11 @@
 /*
  * Screenshot or looping video on the blue backdrop used across the docs.
+ * Pass an <img> as a child in MDX to keep Mintlify's click-to-zoom.
  * Pass `video` for an autoplaying clip; `alt` doubles as the video title.
  * Pass `maxWidth` (e.g. "380px") to keep tall or narrow shots from filling
  * the whole column; they stay centred on the backdrop.
  */
-export const Showcase = ({ src, alt, caption, video = false, maxWidth }) => {
+export const Showcase = ({ src, alt, caption, video = false, maxWidth, children }) => {
   const mediaStyle = { width: "100%", display: "block" };
 
   return (
@@ -31,7 +32,7 @@ export const Showcase = ({ src, alt, caption, video = false, maxWidth }) => {
         >
           {video ? (
             <video autoPlay muted loop playsInline src={src} title={alt} style={mediaStyle} />
-          ) : (
+          ) : children ?? (
             <img src={src} alt={alt} style={mediaStyle} />
           )}
         </div>
