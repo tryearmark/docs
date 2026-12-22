@@ -5,9 +5,19 @@ description: "Choose a microphone, select your languages, and decide whether Ear
 keywords: ["dictation", "microphone", "Bluetooth", "AirPods", "languages", "auto-detect", "screen context"]
 ---
 
+import { Showcase } from "/snippets/showcase.jsx";
+
 ## Microphone
 
 Open **Settings > Dictation > General > Microphone** to choose the mic you want to use.
+
+<Showcase>
+  <img
+    src="/images/dictation/microphone-and-languages.webp"
+    alt="General settings. Auto uses the Studio Display microphone while AirPods Pro are connected. Languages is set to English."
+    className="w-full"
+  />
+</Showcase>
 
 <Tip icon="headphones">
   **For AirPods and other Bluetooth headsets, we recommend Auto.** When possible, Earmark uses a separate microphone to keep your headphones sounding clear.
@@ -28,3 +38,11 @@ Afrikaans, Arabic, Cantonese, Catalan, Danish, Dutch, English, Estonian, Finnish
 Earmark can use nearby text to help spell names and terms. It skips password fields.
 
 Turn this off in **Settings > Dictation > Context**. This also turns off [automatic spelling learning](/dictation/dictionary#automatic-spelling-learning).
+
+<Showcase>
+  <img
+    src="/images/dictation/context.webp"
+    alt="Context settings with both Use what’s on screen and Learn corrected spellings turned on."
+    className="w-full"
+  />
+</Showcase>

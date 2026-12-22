@@ -5,6 +5,8 @@ description: "Speak instead of typing on Mac or Windows. Earmark removes false s
 keywords: ["dictation", "voice typing", "speech to text", "hands-free", "Mac", "Windows", "Ctrl + Win"]
 ---
 
+import { Showcase } from "/snippets/showcase.jsx";
+
 <video
   autoPlay
   muted
@@ -44,6 +46,27 @@ Let go to insert the text at your cursor.
 ## Shortcuts
 
 Open **Settings > Dictation > Shortcuts** and choose the keys you want to use. To practice, go to **General** and click **Replay setup**.
+
+<Tabs>
+  <Tab title="Mac">
+    <Showcase>
+      <img
+        src="/images/dictation/shortcuts-mac.webp"
+        alt="Mac shortcuts. Hold fn to talk or double-tap fn to start hands-free dictation."
+        className="w-full"
+      />
+    </Showcase>
+  </Tab>
+  <Tab title="Windows">
+    <Showcase>
+      <img
+        src="/images/dictation/shortcuts-windows.webp"
+        alt="Windows shortcuts. Hold Ctrl + Win to talk or double-tap Ctrl + Win to start hands-free dictation."
+        className="w-full"
+      />
+    </Showcase>
+  </Tab>
+</Tabs>
 
 <Tip icon="headphones">
   Using AirPods or another Bluetooth headset? We recommend setting [Microphone to Auto](/dictation/audio-and-languages#microphone) for better sound quality.
